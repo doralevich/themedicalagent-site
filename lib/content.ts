@@ -36,10 +36,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It Your Practice",
-    body: "Your specialty, your patient population, your systems, and your voice. Set what the agent may draft, what it must route to a clinician, and what stays off limits. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "Your specialty, your patient population, your systems, and your voice. Set what the agent may draft, what it must route to a clinician, and what stays off limits. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -123,7 +123,7 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your specialty, your patient population, your standing instructions and your voice. Your agent is built from it and running as soon as you connect the systems the work already lives in. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your specialty, your patient population, your standing instructions and your voice. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Does it replace front office staff?",
@@ -131,6 +131,6 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your systems, your volume and your PHI requirements, book a consultation and we will give you a number.",
+    a: "It depends on your systems, your volume and your PHI requirements. Book a discovery call and we will scope it with you.",
   },
 ];
