@@ -8,7 +8,7 @@ import { CAPABILITIES, PROCESS } from "@/lib/content";
 import { breadcrumb, pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "How It Works: Running in Fifteen Minutes, Better Every Week",
+  title: "How It Works: Built Around Your Practice, Better Every Week",
   description:
     "What The Medical Agent does, how it gets configured around your specialty and your standing instructions, and what the first weeks look like.",
   path: "/how-it-works",
@@ -78,7 +78,7 @@ export default function Page() {
             <div className="text-center mb-12">
               <Label on="dark">The Timeline</Label>
               <h2 className="text-3xl md:text-4xl font-bold text-white leading-tight">
-                Running in Fifteen Minutes. Better Every Week.
+                Built Around Your Practice. Better Every Week.
               </h2>
             </div>
             <div className="grid md:grid-cols-3 gap-8">

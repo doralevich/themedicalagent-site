@@ -3,12 +3,9 @@
 export const SITE_URL = "https://themedicalagent.ai";
 export const SITE_NAME = "The Medical Agent";
 
-/** Self-serve. The questionnaire and the checkout both run on ApolloClaw, so every
- *  "Build Your Agent" CTA points there. */
-export const BUILD_LINK = "https://www.apolloclaw.ai/build/medical";
-
-/** Consultation. cal.com is canonical - the old calendly link is stale. */
-export const DEMO_LINK = "https://cal.com/therealdaveo/apollo-claw";
+/** The one call to action, everywhere: "Book a Discovery Call". The self-serve "Build Your Agent"
+ *  link was removed Dec 28 2026 (David: clients do not register and build online). */
+export const DISCOVERY_CALL_LINK = "https://cal.com/therealdaveo/apollo-claw";
 
 export const PARENT_SITE = "https://apolloclaw.ai";
 export const CONTACT_EMAIL = "hello@apolloclaw.ai";
