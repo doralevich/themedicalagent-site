@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI administrative support for medical practices. Patient reminders and recalls, prior authorizations and appeals, plain-language patient instructions, records organization, and literature summaries for clinicians.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
