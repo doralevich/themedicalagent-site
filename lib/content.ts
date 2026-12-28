@@ -129,8 +129,4 @@ export const FAQS = [
     q: "Does it replace front office staff?",
     a: "It replaces the part of their day nobody was hired for: retyping the same instructions, chasing the same authorizations, sorting the same fax pile. Most practices find the same team gets meaningfully more done rather than getting smaller.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your systems, your volume and your PHI requirements. Book a discovery call and we will scope it with you.",
-  },
 ];

@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "EHR compatibility, setup time, HIPAA and PHI handling, cost, and where The Medical Agent stops and a clinician takes over.",
+    "EHR compatibility, HIPAA and PHI handling, and where The Medical Agent stops and a clinician takes over.",
   path: "/faq",
   keywords: [
     "medical AI FAQ",
-    "medical AI cost",
     "healthcare AI EHR compatibility",
-    "AI agent setup time",
   ],
 });
 
